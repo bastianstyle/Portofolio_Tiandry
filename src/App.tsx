@@ -45,6 +45,33 @@ const projects = [
     repository: "https://github.com/bastianstyle/EduFlow-LMS",
     technologies: ["Next.js 14", "TypeScript", "Prisma", "Tailwind CSS"],
   },
+  {
+    number: "06",
+    image: "/images/AI Data Analyst Agent.png",
+    repository: "https://github.com/bastianstyle/AIDataAnalystAgent",
+    technologies: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "PostgreSQL",
+      "SQL",
+      "FastAPI",
+      "Pydantic",
+      "REST API",
+      "LLM",
+      "LangGraph",
+      "Prompt Engineering",
+      "Function Calling",
+      "Scikit-learn",
+      "Docker",
+      "Pytest",
+      "GitHub Actions",
+      "Git",
+      "GitHub",
+    ],
+  },
 ];
 
 function App() {

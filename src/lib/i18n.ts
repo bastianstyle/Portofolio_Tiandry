@@ -109,6 +109,16 @@ export const copy = {
           linkLabel: "Diskusikan proyek",
           repositoryLabel: "Buka repositori GitHub",
         },
+        {
+          title: "AI Data Analyst Agent",
+          type: "ANALYTICS PLATFORM · AI-POWERED",
+          role: "AI & Data Analytics Developer",
+          description:
+            "AI Data Analyst Agent merupakan platform analisis data berbasis Artificial Intelligence yang dirancang untuk membantu pengguna melakukan analisis dataset secara otomatis menggunakan pendekatan Natural Language Processing dan Large Language Models (LLM). Platform ini memungkinkan pengguna mengunggah dataset dalam format CSV atau Excel, melakukan data profiling, data cleaning, Exploratory Data Analysis (EDA), visualisasi data, deteksi anomali, serta predictive analytics. Dilengkapi dengan AI Analyst Assistant yang memungkinkan pengguna berinteraksi dengan dataset menggunakan bahasa alami, memperoleh insight, menjalankan analisis data, dan menghasilkan laporan secara lebih efisien. Proyek ini mengintegrasikan teknologi AI Engineering, Data Analytics, Machine Learning, dan Backend Development untuk membangun sistem analisis data yang interaktif dan otomatis.",
+          alt: "AI Data Analyst Agent workspace showing dataset analysis, data quality findings, and the AI analyst chat",
+          linkLabel: "Diskusikan proyek",
+          repositoryLabel: "Buka repositori GitHub",
+        },
       ],
     },
     contact: {
@@ -243,6 +253,16 @@ export const copy = {
           description:
             "An online learning platform for students, instructors, and administrators, with courses, progress tracking, quizzes, assignments, certificates, and course administration.",
           alt: "EduFlow LMS dashboard preview with course progress and learning activity",
+          linkLabel: "Discuss project",
+          repositoryLabel: "Open GitHub repository",
+        },
+        {
+          title: "AI Data Analyst Agent",
+          type: "AI-POWERED DATA ANALYTICS PLATFORM",
+          role: "AI & Data Analytics Developer",
+          description:
+            "AI Data Analyst Agent is an AI-powered data analytics platform designed to automate dataset analysis using Natural Language Processing and Large Language Models (LLMs). The platform allows users to upload CSV or Excel datasets and perform automated data profiling, data cleaning, Exploratory Data Analysis (EDA), data visualization, anomaly detection, and predictive analytics. It features an AI Analyst Assistant that enables users to interact with datasets using natural language, generate analytical insights, execute data analysis tasks, and produce reports more efficiently. This project combines AI Engineering, Data Analytics, Machine Learning, and Backend Development to build an interactive and automated data analysis platform.",
+          alt: "AI Data Analyst Agent workspace showing dataset analysis, data quality findings, and the AI analyst chat",
           linkLabel: "Discuss project",
           repositoryLabel: "Open GitHub repository",
         },
