@@ -114,7 +114,7 @@ export const copy = {
           type: "ANALYTICS PLATFORM · AI-POWERED",
           role: "AI & Data Analytics Developer",
           description:
-            "AI Data Analyst Agent merupakan platform analisis data berbasis Artificial Intelligence yang dirancang untuk membantu pengguna melakukan analisis dataset secara otomatis menggunakan pendekatan Natural Language Processing dan Large Language Models (LLM). Platform ini memungkinkan pengguna mengunggah dataset dalam format CSV atau Excel, melakukan data profiling, data cleaning, Exploratory Data Analysis (EDA), visualisasi data, deteksi anomali, serta predictive analytics. Dilengkapi dengan AI Analyst Assistant yang memungkinkan pengguna berinteraksi dengan dataset menggunakan bahasa alami, memperoleh insight, menjalankan analisis data, dan menghasilkan laporan secara lebih efisien. Proyek ini mengintegrasikan teknologi AI Engineering, Data Analytics, Machine Learning, dan Backend Development untuk membangun sistem analisis data yang interaktif dan otomatis.",
+            "Platform AI untuk menganalisis dataset CSV dan Excel secara otomatis, mencakup data profiling, pembersihan data, visualisasi, deteksi anomali, dan prediksi. AI Analyst Assistant memungkinkan pengguna mengeksplorasi data dengan bahasa alami serta memperoleh insight dan laporan.",
           alt: "AI Data Analyst Agent workspace showing dataset analysis, data quality findings, and the AI analyst chat",
           linkLabel: "Diskusikan proyek",
           repositoryLabel: "Buka repositori GitHub",
@@ -271,7 +271,7 @@ export const copy = {
           type: "AI-POWERED DATA ANALYTICS PLATFORM",
           role: "AI & Data Analytics Developer",
           description:
-            "AI Data Analyst Agent is an AI-powered data analytics platform designed to automate dataset analysis using Natural Language Processing and Large Language Models (LLMs). The platform allows users to upload CSV or Excel datasets and perform automated data profiling, data cleaning, Exploratory Data Analysis (EDA), data visualization, anomaly detection, and predictive analytics. It features an AI Analyst Assistant that enables users to interact with datasets using natural language, generate analytical insights, execute data analysis tasks, and produce reports more efficiently. This project combines AI Engineering, Data Analytics, Machine Learning, and Backend Development to build an interactive and automated data analysis platform.",
+            "An AI-powered platform for analyzing CSV and Excel datasets, with data profiling, cleaning, visualization, anomaly detection, and predictive analytics. Its AI Analyst Assistant lets users explore datasets in natural language and generate insights and reports.",
           alt: "AI Data Analyst Agent workspace showing dataset analysis, data quality findings, and the AI analyst chat",
           linkLabel: "Discuss project",
           repositoryLabel: "Open GitHub repository",
