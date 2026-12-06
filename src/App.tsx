@@ -359,7 +359,7 @@ function App() {
                     <Mail className="size-4" />
                   </a>
                   <a
-                    href="/CV_TiandrySimatupang.pdf"
+                    href="/CV_TiandrySimatupang1.pdf"
                     download="Tiandry_Simatupang_CV.pdf"
                     className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-sm font-medium text-accent transition hover:border-accent/40 hover:bg-white/[0.035]"
                   >
