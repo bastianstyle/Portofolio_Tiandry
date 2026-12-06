@@ -119,6 +119,16 @@ export const copy = {
           linkLabel: "Diskusikan proyek",
           repositoryLabel: "Buka repositori GitHub",
         },
+        {
+          title: "AI Doc Assistant — RAG Intelligence Platform",
+          type: "AI APPLICATION · 2026",
+          role: "AI Engineer & Full-Stack Developer",
+          description:
+            "Mengembangkan platform AI Document Assistant berbasis Retrieval-Augmented Generation (RAG) untuk mengelola dokumen dan menjawab pertanyaan berdasarkan informasi yang relevan. Dilengkapi document processing, knowledge base management, hybrid retrieval, serta jawaban AI dengan referensi sumber dokumen.",
+          alt: "Tampilan AI Doc Assistant dengan dokumen, pencarian pengetahuan, dan jawaban bertenaga RAG",
+          linkLabel: "Diskusikan proyek",
+          repositoryLabel: "Buka repositori GitHub",
+        },
       ],
     },
     contact: {
@@ -263,6 +273,16 @@ export const copy = {
           description:
             "AI Data Analyst Agent is an AI-powered data analytics platform designed to automate dataset analysis using Natural Language Processing and Large Language Models (LLMs). The platform allows users to upload CSV or Excel datasets and perform automated data profiling, data cleaning, Exploratory Data Analysis (EDA), data visualization, anomaly detection, and predictive analytics. It features an AI Analyst Assistant that enables users to interact with datasets using natural language, generate analytical insights, execute data analysis tasks, and produce reports more efficiently. This project combines AI Engineering, Data Analytics, Machine Learning, and Backend Development to build an interactive and automated data analysis platform.",
           alt: "AI Data Analyst Agent workspace showing dataset analysis, data quality findings, and the AI analyst chat",
+          linkLabel: "Discuss project",
+          repositoryLabel: "Open GitHub repository",
+        },
+        {
+          title: "AI Doc Assistant — RAG Intelligence Platform",
+          type: "AI APPLICATION · 2026",
+          role: "AI Engineer & Full-Stack Developer",
+          description:
+            "Developed an AI-powered Document Assistant using Retrieval-Augmented Generation (RAG) to manage documents and answer questions based on relevant information. Features include document processing, knowledge base management, hybrid retrieval, and source-grounded AI responses with traceable citations.",
+          alt: "AI Doc Assistant interface with documents, knowledge search, and RAG-powered answers",
           linkLabel: "Discuss project",
           repositoryLabel: "Open GitHub repository",
         },

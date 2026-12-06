@@ -72,6 +72,24 @@ const projects = [
       "GitHub",
     ],
   },
+  {
+    number: "07",
+    image: "/images/ai-doc-assistant.png",
+    repository: "https://github.com/bastianstyle/AIDocAssistant",
+    technologies: [
+      "Python",
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "pgvector",
+      "Google Gemini",
+      "Sentence Transformers",
+      "BAAI/bge-m3",
+      "RAG",
+      "Docker",
+    ],
+  },
 ];
 
 function App() {
